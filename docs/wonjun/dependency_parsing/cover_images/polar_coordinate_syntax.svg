@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="pcs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f6fc"/>
+      <stop offset="1" stop-color="#dbe6f7"/>
+    </linearGradient>
+    <pattern id="pcs-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1e4ea3" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="360" fill="url(#pcs-bg)"/>
+  <rect width="600" height="360" fill="url(#pcs-dots)"/>
+
+  <!-- polar grid centered on the anchor embedding -->
+  <g fill="none" stroke="#1e4ea3">
+    <circle cx="300" cy="180" r="45"  stroke-opacity="0.18"/>
+    <circle cx="300" cy="180" r="90"  stroke-opacity="0.18"/>
+    <circle cx="300" cy="180" r="132" stroke-opacity="0.18"/>
+  </g>
+  <g stroke="#1e4ea3" stroke-opacity="0.12" stroke-width="1">
+    <line x1="300" y1="180" x2="432" y2="180"/>
+    <line x1="300" y1="180" x2="393" y2="87"/>
+    <line x1="300" y1="180" x2="300" y2="48"/>
+    <line x1="300" y1="180" x2="207" y2="87"/>
+    <line x1="300" y1="180" x2="168" y2="180"/>
+    <line x1="300" y1="180" x2="207" y2="273"/>
+    <line x1="300" y1="180" x2="300" y2="312"/>
+    <line x1="300" y1="180" x2="393" y2="273"/>
+  </g>
+
+  <!-- angle marker (theta) -->
+  <path d="M 330 180 A 30 30 0 0 0 326 165" fill="none" stroke="#1e4ea3" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="343" y="171" font-family="JetBrains Mono, monospace" font-size="12" fill="#1e4ea3" fill-opacity="0.6">θ</text>
+
+  <!-- directed relations: distance (radius) + direction (angle) -> relation type -->
+  <g stroke="#1e4ea3" stroke-width="1.6" stroke-opacity="0.6" fill="none" stroke-linecap="round">
+    <line x1="300" y1="180" x2="414" y2="114"/>
+    <line x1="300" y1="180" x2="222" y2="135"/>
+    <line x1="300" y1="180" x2="261" y2="288"/>
+  </g>
+  <g fill="#1e4ea3" fill-opacity="0.7">
+    <polygon points="414,114 407,124 402,115"/>
+    <polygon points="222,135 234,136 229,145"/>
+    <polygon points="261,288 260,276 269,279"/>
+  </g>
+
+  <!-- relation-type labels -->
+  <g font-family="JetBrains Mono, monospace" font-size="11" fill="#1e4ea3" fill-opacity="0.7" text-anchor="middle">
+    <text x="352" y="134">nsubj</text>
+    <text x="252" y="150">det</text>
+    <text x="256" y="248">amod</text>
+  </g>
+
+  <!-- nearby word embeddings -->
+  <g>
+    <circle cx="414" cy="114" r="7" fill="#1e4ea3" fill-opacity="0.7"/>
+    <circle cx="222" cy="135" r="7" fill="#1e4ea3" fill-opacity="0.7"/>
+    <circle cx="261" cy="288" r="7" fill="#1e4ea3" fill-opacity="0.7"/>
+    <!-- anchor (head) embedding at the origin -->
+    <circle cx="300" cy="180" r="9" fill="#1e4ea3" fill-opacity="0.9"/>
+    <circle cx="300" cy="180" r="9" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.4"/>
+  </g>
+
+  <text x="300" y="338" font-family="JetBrains Mono, monospace" font-size="11" fill="#1e4ea3" fill-opacity="0.6" text-anchor="middle">distance × direction</text>
+</svg>
